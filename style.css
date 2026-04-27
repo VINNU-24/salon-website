@@ -1,0 +1,130 @@
+body {
+margin:0;
+font-family: Arial;
+background:#0a0a0a;
+color:white;
+text-align:center;
+}
+
+#main{display:none;}
+
+.hero {
+height:100vh;
+background:url('images/bg.jpg') center/cover;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.logo {
+width:90px;
+border-radius:50%;
+margin-bottom:10px;
+}
+
+.hero h1 {
+color:#f5c542;
+font-size:28px;
+}
+
+.hero h2 {
+font-size:30px;
+}
+
+.btns a {
+margin:8px;
+padding:12px 20px;
+border-radius:25px;
+text-decoration:none;
+color:white;
+display:inline-block;
+}
+
+.whatsapp{background:#25D366;}
+.call{background:#ff9800;}
+.direction{background:#444;}
+
+.services {
+padding:20px;
+display:grid;
+grid-template-columns:1fr;
+gap:15px;
+}
+
+.card {
+background:#111;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 0 10px #000;
+}
+
+.card img {
+width:100%;
+height:180px;
+object-fit:cover;
+}
+
+.card h3 {
+margin:10px;
+color:#f5c542;
+}
+
+.card p {
+margin-bottom:10px;
+}
+
+.location {
+padding:20px;
+}
+
+.shop-img {
+width:100%;
+border-radius:10px;
+}
+
+.map-btn {
+display:block;
+margin-top:10px;
+padding:10px;
+background:#f5c542;
+color:black;
+text-decoration:none;
+border-radius:5px;
+}
+
+.contact {
+padding:20px;
+}
+
+.bottom-bar {
+position:fixed;
+bottom:0;
+width:100%;
+display:flex;
+justify-content:space-around;
+background:black;
+padding:10px;
+}
+
+.bottom-bar a {
+font-size:22px;
+text-decoration:none;
+color:white;
+}
+
+#loader {
+position:fixed;
+width:100%;
+height:100%;
+background:black;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.logo-loader {
+width:100px;
+border-radius:50%;
+}
